@@ -7,7 +7,7 @@ The goal of the project is to explore electricity usage trends across states and
 LIVE URL - https://electricity-consumption-0ldd.onrender.com/
 
 
-Video Demonstration - 
+Video Demonstration - https://drive.google.com/file/d/157MzOJfnVMy8lKFfrW3L8xYH-RRj1lqb/view?usp=sharing
 
 Document Link- https://docs.google.com/document/d/1Ff76PTguAkCEs9EwbvR12teT2JDjJg5G/edit?usp=drive_link&ouid=113315764675965387299&rtpof=true&sd=true
 
